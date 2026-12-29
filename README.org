@@ -15,16 +15,16 @@ Colorscheme with clearly defined contrasting colors and a slightly earthy tone.
 
     | TERMCOL        | NR | HEX     | RGB           |
     |----------------+----+---------+---------------|
-    | black          |  0 | #1C1B19 | 28,  27,  25  |
+    | black          |  0 | #121110 | 18,  17,  16  |
     | red            |  1 | #EF2F27 | 239, 47, 39   |
     | green          |  2 | #519F50 | 81,  159, 80  |
     | yellow         |  3 | #FBB829 | 251, 184, 41  |
     | blue           |  4 | #2C78BF | 44, 120, 191  |
     | magenta        |  5 | #E02C6D | 224, 44,  109 |
     | cyan           |  6 | #0AAEB3 | 10, 174, 179  |
-    | white          |  7 | #BAA67F | 186, 166, 127 |
+    | white          |  7 | #C5B088 | 197, 176, 136 |
     |----------------+----+---------+---------------|
-    | bright-black   |  8 | #918175 | 145, 129, 117 |
+    | bright-black   |  8 | #917E6B | 145, 126, 107 |
     | brright-red    |  9 | #F75341 | 247, 83, 65   |
     | bright-green   | 10 | #98BC37 | 152, 188, 55  |
     | bright-yellow  | 11 | #FED06E | 254, 208, 110 |

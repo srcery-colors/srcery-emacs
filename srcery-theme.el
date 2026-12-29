@@ -72,7 +72,7 @@
   :type 'boolean
   :group 'srcery)
 
-(defcustom srcery-black "#1C1B19"
+(defcustom srcery-black "#121110"
   "Palette - black."
   :type 'string
   :group 'srcery)
@@ -107,12 +107,12 @@
   :type 'string
   :group 'srcery)
 
-(defcustom srcery-white "#BAA67F"
+(defcustom srcery-white "#C5B088"
   "Palette - white."
   :type 'string
   :group 'srcery)
 
-(defcustom srcery-bright-black "#918175"
+(defcustom srcery-bright-black "#917E6B"
   "Palette - bright black."
   :type 'string
   :group 'srcery)
@@ -162,68 +162,58 @@
   :type 'string
   :group 'srcery)
 
-(defcustom srcery-hard-black "#121212"
-  "Palette xterm 233 - hard black."
+(defcustom srcery-hard-black "#0E0D0C"
+  "Palette xterm 232 - hard black."
   :type 'string
   :group 'srcery)
 
-(defcustom srcery-gray-1 "#262626"
+(defcustom srcery-gray-1 "#1C1B19"
   "Palette xterm 235 - gray 1."
   :type 'string
   :group 'srcery)
 
-(defcustom srcery-gray-2 "#303030"
+(defcustom srcery-gray-2 "#262522"
   "Palette xterm 236 - gray 2."
   :type 'string
   :group 'srcery)
 
-(defcustom srcery-gray-3 "#3A3A3A"
+(defcustom srcery-gray-3 "#312F2C"
   "Palette xterm 237 - gray 3."
   :type 'string
   :group 'srcery)
 
-(defcustom srcery-gray-4 "#444444"
+(defcustom srcery-gray-4 "#3B3935"
   "Palette xterm 238 - gray 4."
   :type 'string
   :group 'srcery)
 
-(defcustom srcery-gray-5 "#4E4E4E"
+(defcustom srcery-gray-5 "#45433E"
   "Palette xterm 239 - gray 5."
   :type 'string
   :group 'srcery)
 
-(defcustom srcery-gray-6 "#585858"
+(defcustom srcery-gray-6 "#504D47"
   "Palette xterm 240 - gray 6."
   :type 'string
   :group 'srcery)
 
-(defcustom srcery-dark-red "#5f0000"
-  "Palette xterm 52."
+(defcustom srcery-dark-red "#4f2321"
+  "Palette xterm 88."
   :type 'string
   :group 'srcery)
 
-(defcustom srcery-dark-green "#005f00"
+(defcustom srcery-dark-green "#294229"
   "Palette xterm 22."
   :type 'string
   :group 'srcery)
 
-(defcustom srcery-dark-cyan "#005f5f"
-  "Palette xterm 23."
-  :type 'string
-  :group 'srcery)
-
-(defcustom srcery-dark-blue "#00005f"
-  "Palette xterm 17."
+(defcustom srcery-dark-yellow "#433519"
+  "Palette xterm 94."
   :type 'string
   :group 'srcery)
 
 (defcustom srcery-teal "#008080"
   "Palette xterm 30 - Teal."
-  :type 'string
-  :group 'srcery)
-
-(defcustom srcery-green3 "#00d700"
-  "Palette xterm 40 - Green3."
   :type 'string
   :group 'srcery)
 
@@ -250,7 +240,7 @@
 
        (srcery-256-orange          "color-202")
        (srcery-256-bright-orange   "color-208")
-       (srcery-256-hard-black      "color-233")
+       (srcery-256-hard-black      "color-232")
        (srcery-256-gray-1          "color-235")
        (srcery-256-gray-2          "color-236")
        (srcery-256-gray-3          "color-237")
@@ -258,13 +248,11 @@
        (srcery-256-gray-5          "color-239")
        (srcery-256-gray-6          "color-240")
 
-       (srcery-256-dark-red       "color-52")
+       (srcery-256-dark-red       "color-88")
        (srcery-256-dark-green     "color-22")
-       (srcery-256-dark-cyan      "color-23")
-       (srcery-256-dark-blue      "color-17")
+       (srcery-256-dark-yellow    "color-94")
 
-       (srcery-256-teal           "color-30")
-       (srcery-256-green3         "color-40"))
+       (srcery-256-teal           "color-30"))
 
   (custom-theme-set-faces
    'srcery
@@ -868,8 +856,8 @@
       (,srcery-256-class (:background ,srcery-256-blue))))
 
    `(diredfl-compressed-file-name
-     ((,srcery-class (:foreground ,srcery-green3))
-      (,srcery-256-class (:foreground ,srcery-256-green3))))
+     ((,srcery-class (:foreground ,srcery-bright-green))
+      (,srcery-256-class (:foreground ,srcery-256-bright-green))))
 
    `(diredfl-compressed-file-suffix
      ((,srcery-class (:foreground ,srcery-bright-green))
@@ -963,16 +951,16 @@
       (,srcery-256-class(:background ,srcery-256-dark-red))))
 
    `(ediff-current-diff-Ancestor
-     ((,srcery-class(:background ,srcery-dark-cyan))
-      (,srcery-256-class(:background ,srcery-256-dark-cyan))))
+     ((,srcery-class(:background ,srcery-gray-5))
+      (,srcery-256-class(:background ,srcery-256-gray-5))))
 
    `(ediff-current-diff-B
      ((,srcery-class(:background ,srcery-dark-green))
       (,srcery-256-class(:background ,srcery-256-dark-green))))
 
    `(ediff-current-diff-C
-     ((,srcery-class(:background ,srcery-dark-blue))
-      (,srcery-256-class(:background ,srcery-256-dark-blue))))
+     ((,srcery-class(:background ,srcery-dark-yellow))
+      (,srcery-256-class(:background ,srcery-256-dark-yellow))))
 
    `(ediff-even-diff-A
      ((,srcery-class(:background ,srcery-gray-1))
